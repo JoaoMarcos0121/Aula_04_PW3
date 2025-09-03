@@ -1,0 +1,83 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    background-color: #000000;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.formContainer {
+    width: 400px;
+    height: 350px;
+    padding: 2.5rem 2rem;
+    background-color: #fafafa;
+    border-radius: 20px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.title {
+    text-align: center;
+    color: #1f2937;
+    margin-bottom: 2rem;
+    font-weight: 600;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+}
+
+.formGroup {
+    margin-bottom: 1.5rem;
+}
+
+.label {
+    display: block;
+    text-align: start;
+    margin-bottom: 0.5rem;
+    font-weight: 600;
+    color: #1d2128;
+    font-size: 0.875rem;
+    text-transform: uppercase;
+    letter-spacing: 0.025em;
+}
+
+.input {
+    width: 100%;
+    padding: 0.75rem 0;
+    border: none;
+    border-bottom: 2px solid #5f656f;
+    background-color: transparent;
+    font-size: 1rem;
+    transition: border-color 0.2s ease;
+    box-sizing: border-box;
+}
+
+.input:focus {
+    outline: none;
+    border-bottom-color: #0051ff;
+}
+
+.input::placeholder {
+    color: #9ca3af;
+}
+
+.submitButton {
+    width: 100%;
+    padding: 0.875rem;
+    border: none;
+    background-color: #111827;
+    color: #ffffff;
+    font-size: 0.875rem;
+    font-weight: 500;
+    letter-spacing: 0.025em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+    margin-top: 1rem;
+    border-radius: 10px;
+}
+
+.submitButton:hover {
+    background-color: #000000;
+}
